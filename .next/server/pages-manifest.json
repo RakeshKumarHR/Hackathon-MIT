@@ -1,0 +1,9 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/evaluator/dashboard": "pages/evaluator/dashboard.js",
+  "/api/teams": "pages/api/teams.js",
+  "/evaluator/login": "pages/evaluator/login.js",
+  "/api/results": "pages/api/results.js"
+}
